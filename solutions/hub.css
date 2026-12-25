@@ -1,0 +1,77 @@
+.architect .banner{padding:43px 0;background-position:50% 55%;background-image:linear-gradient(95deg,#03132eed,#031d47b5 48%,#06143544),url(/city.webp)}
+.banner .wrap,.cta,#tools,.selectors,.mapTools,.tokens,.architect .actions,#lead .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.banner .wrap{justify-content:space-between}
+#locale{border:1px solid #fff9;border-radius:7px;min-height:52px;color:white;padding:0 19px;background:#05163399}
+.toolrow{background:white;border-bottom:1px solid #dce3ec}
+#tools{justify-content:space-between;gap:0}
+#tools button{font-size:.97rem;font-weight:600;padding:22px 4px 18px;border-bottom:3px solid transparent}
+#tools [aria-pressed=true]{border-color:var(--red);color:#bb172c}
+#tools button:last-child{color:#165ca2}
+.selectors{margin:26px 0 18px;gap:15px}
+.selectors label{font-weight:bold}
+select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 10'%3E%3Cpath d='M1 2L7 8L13 2' stroke='%231c4471' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center;background-size:13px;border:1px solid #b9cbe1;color:#0a3060;font:inherit;border-radius:8px;padding:12px 42px 12px 14px;min-height:48px}
+#sector{font-weight:600;max-width:100%}
+.areas{flex:1;margin:0;gap:5px;border:none;min-width:600px}
+.areas button{font-size:.93rem}
+.areas [aria-pressed=true]{color:#0b4884;border-color:#0c579b}
+.mapTools{padding:11px 16px;border-bottom:1px solid #dbe4f0;gap:7px}
+.mapTools strong{margin-right:auto}
+.mapTools button,.secondary{padding:10px 14px;border-radius:7px;border:1px solid #cdd9e9;font-size:.9rem;font-weight:bold;background:white;color:#14497e}
+.mapTools button:hover,.secondary:hover{background:#eaf4ff}
+.mapTools button:disabled{opacity:.45;cursor:default}
+.mapTools button[aria-pressed=true]{background:#0d3f76;color:white}
+.viewport,.scrollTable{overflow:auto}
+.device{width:63px;height:46px;object-fit:contain;mix-blend-mode:multiply}
+.freeze{overflow:hidden}
+.design figure.expanded{position:fixed;inset:0;z-index:50;margin:0;background:#fff;overflow:auto;display:flex;flex-direction:column;justify-content:safe center;border-radius:0}
+.expanded>*{flex-shrink:0}
+.expanded .map{padding:5%}
+.expanded #nodes{row-gap:95px}
+.expanded .map #nodes>*{min-height:130px}
+.expanded .device{width:90px;height:60px}
+.flowing .wires>path{animation:flow 1.3s linear infinite;stroke-dasharray:19 5}
+.flowing .wires>path[stroke-dasharray]{stroke-dasharray:5 7}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@media(prefers-reduced-motion:reduce){.flowing .wires>path{animation:none;stroke-width:3}}
+#toolView{margin-top:26px;background:#fff;padding:clamp(18px,3.3vw,48px);border:1px solid #dae5f1;border-radius:15px}
+#toolView h2{margin-top:0;font-size:clamp(1.8rem,3vw,2.45rem)}
+#toolView h3{margin:0 0 15px}
+#toolView p{font-size:1rem;line-height:1.55;margin-bottom:16px}
+#toolView select{margin:8px 0 22px;display:block;max-width:100%}
+#toolView input,#toolView select{font-weight:400}
+#toolView a,.textAction{color:#0b599d;font-weight:600}
+#toolView a:hover,.textAction:hover{text-decoration:underline}
+.tileGrid,.formGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tileGrid article,.group,#result:not(:empty){background:#f3f7fc;border-radius:12px;padding:23px;display:flex;flex-direction:column;align-items:start}
+.tokens{gap:7px;margin-bottom:22px}
+.tokens a,.designLink{font-size:.94rem;background:white;padding:9px 12px;border:1px solid #d9e4f2;border-radius:6px}
+.textAction{margin-top:auto}
+.group{flex-direction:row;align-items:center;margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.group strong{width:100%}
+.tileGrid .designLink{margin-top:20px}
+.scrollTable{margin-bottom:25px}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{border-bottom:1px solid #d9e4f2;padding:15px}
+th{background:#0c315e;color:white}td strong{color:#04694f}td a{font-size:.88rem}
+.formGrid{grid-template-columns:1fr 1fr}
+.formGrid select{width:100%}
+#result:not(:empty){margin-top:25px}
+.advisor{border:1px solid #dae5f1;border-radius:10px;padding:0 22px;margin-bottom:26px}
+#advice{margin-top:12px}
+:lang(km){line-height:1.65}
+html[lang=km] .areas button{font-size:.86rem}
+@media(max-width:1100px){.tileGrid{grid-template-columns:1fr 1fr}.areas{flex-basis:100%}#tools button{font-size:.9rem}.banner .wrap{gap:20px}}
+@media(max-width:820px){#tools{display:grid;grid-template-columns:repeat(3,1fr)}#tools button{padding:12px 4px}.areas{min-width:0}.tileGrid,.formGrid{grid-template-columns:1fr}.mapTools strong{flex-basis:100%}.mapTools button{padding:9px}.device,.expanded .device{width:54px;height:32px}.formGrid{gap:0}.selectors{gap:6px}.mapTools{gap:4px;padding:10px}.mapTools button{font-size:.8rem}.expanded #nodes{row-gap:45px}.banner .wrap{align-items:start}.design h2{overflow-wrap:anywhere}}
+@media(max-width:420px){#tools{grid-template-columns:1fr 1fr}.selectors select{flex:1;width:65%}.architect .areas button{font-size:.78rem}}
+@media print{.mapTools,.toolrow,.selectors,#toolView,.pathlist{display:none!important}.map{width:100%!important}.device{width:40px;height:30px}.viewport{overflow:visible}.flowing .wires>path{animation:none}.architect .design{padding:0}.map #nodes>*{overflow-wrap:anywhere}}
+.storyFilters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px}
+#toolView .storyFilters :is(input,select){width:100%;height:46px;border-radius:7px;background:white;color:#102e4c;border:1px solid #b6cadf;padding:9px;margin:6px 0 0;font:inherit;font-weight:400}
+.caseBar,.caseHead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0}
+.caseHead{width:100%;margin-top:0;font-size:.85rem;text-align:right;color:#38546d}
+.caseHead img{width:42%;height:44px;background:white;padding:7px;object-fit:contain;border-radius:6px}
+.caseHead img[alt=Hornetsecurity]{background:#133454}
+#caseList article{overflow-wrap:anywhere}
+#caseList .tokens{margin:auto 0 18px}
+#caseList .caseSource{color:#b31531}
+#caseList details{font-size:.9rem;border-top:1px solid #d6e2ee;width:100%;margin-top:14px;padding-top:13px}
+#caseList summary{cursor:pointer;color:#344d67}

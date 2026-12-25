@@ -1,0 +1,14 @@
+ELITECH DISTRIBUTOR CAMBODIA | CUSTOMER DISCOVERY
+Partner / lead / date:
+Project alias / industry / sites:
+1. What business task is affected? What happens if it stays unchanged?
+2. How do users perform that task today? Which systems must stay in place?
+3. List users, endpoints, sites, servers and storage by location.
+4. What growth and peak usage do you expect?
+5. Which data needs special handling? Who approves access?
+6. What downtime and data loss can the business tolerate?
+7. Which licenses expire soon? Which contracts affect migration?
+8. Who approves the project, budget and technical acceptance?
+9. What would demonstrate success during a pilot?
+10. Agree a follow-up date, owner and deliverable.
+Exclude credentials and sensitive customer records.

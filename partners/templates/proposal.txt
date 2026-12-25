@@ -1,0 +1,10 @@
+ELITECH PARTNER | CUSTOMER PRESENTATION OUTLINE
+1. Customer objective — decision needed, stakeholders and timeline
+2. Current environment — affected sites, users and service gaps
+3. Recommended architecture — insert the relevant design and mark site-specific changes
+4. Product fit — map each component to a requirement and note compatibility checks
+5. Customer example — cite a relevant vendor story and explain where this project differs
+6. Pilot — owner, schedule, test data, success measures and rollback plan
+7. Delivery — phases, training, support coverage and responsibilities
+8. Commercial scope — attach confirmed quantities, license terms, exclusions and quote validity
+9. Next step — approval needed, owner and date

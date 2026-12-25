@@ -1,0 +1,46 @@
+main{--gap:clamp(32px,6vw,96px)}
+main a:not(.btn){color:#115797;font-weight:700}
+main a:not(.btn):hover{text-decoration:underline}
+.pad{padding-block:clamp(50px,6vw,94px)}
+.pair,.company,.twins,.timeline{display:grid;gap:var(--gap);grid-template-columns:1fr 1fr}
+.pair{align-items:center}
+.intro,.plan{background:#081c3c;color:white}
+.intro{background:radial-gradient(ellipse at 90% 0,#194679,transparent 66%),#071936;padding:clamp(45px,5.4vw,88px) 0}
+.intro h1{font-size:clamp(3.3rem,6vw,6.5rem);max-width:9em}
+.intro p,.plan p{color:#dae6f8}
+.intro p{font-size:clamp(1.1rem,1.35vw,1.35rem);max-width:36ch}
+.intro .tag,.plan .tag,.intro a:not(.btn),.plan a:not(.btn){color:white}
+.go{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+main figure{margin:0;position:relative}
+main figure img{width:100%;display:block;border-radius:14px}
+main figcaption{font-size:.87rem;color:#50617a;margin-top:12px}
+.intro figcaption{color:#bfd3ed}
+main h2{line-height:1.12;margin-bottom:22px;text-wrap:balance}
+.company{grid-template-columns:0.9fr 1.2fr}
+.company p{margin-bottom:16px}
+.purpose{background:#f1f5fa}
+.twins>div+div{border-left:1px solid #cbd7e5;padding-left:var(--gap)}
+.twins p,.timeline p,.steps p{margin:0}
+main ol{list-style:none;padding:0;margin:0}
+.timeline{grid-template-columns:repeat(3,1fr);gap:0;margin:40px 0 24px}
+.timeline li{border-top:2px solid #d6e0ed;padding:25px 26px 12px 0;position:relative}
+.timeline li:before{content:"";position:absolute;background:var(--red);width:12px;height:12px;border-radius:50%;top:-7px;left:0;box-shadow:0 0 0 5px #ffe8eb}
+.timeline time{color:#bc152a;font-weight:bold}
+main h3{font-size:1.22rem;margin:15px 0 8px;letter-spacing:-.02em}
+.timeline p,.steps p,.roles p{font-size:1rem}
+.steps{counter-reset:phase}
+.steps li{position:relative;padding:20px 0 20px 54px;counter-increment:phase}
+.steps li+li{border-top:1px solid #32476a}
+.steps li:before{content:counter(phase,decimal-leading-zero);position:absolute;left:0;top:20px;font-size:1.22rem;color:#ff7480;font-weight:bold}
+.steps h3{margin-top:0}
+.roles h3{border-top:1px solid #dce4ed;padding-top:15px;font-size:1.09rem}
+.roles p{margin-bottom:16px}
+@media(max-width:820px){
+.pair,.company,.twins,.timeline{grid-template-columns:1fr}
+.company{gap:0}.twins>div+div{border:0;padding:0}
+.timeline li{border-top:0;border-left:2px solid #d6e0ed;padding:0 0 26px 24px}
+.timeline li:before{top:3px;left:-7px}
+.timeline h3{margin-top:8px}
+.intro h1{font-size:clamp(2.5rem,12vw,4.7rem)}
+#leadership figure{order:2}.steps li:first-child{padding-top:0}.steps li:first-child:before{top:0}
+}

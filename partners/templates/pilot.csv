@@ -1,0 +1,9 @@
+Phase,Test,Expected result,Actual result,Evidence reference,Owner,Status,Sign-off date
+POC,Agree scope and isolated test data,Test owner approves the plan,,,,Pending,
+POC,Measure current performance,Baseline recorded,,,,Pending,
+POC,Test primary workflow,Agreed threshold met,,,,Pending,
+POC,Test recovery in lab,Recovery within agreed target,,,,Pending,
+UAT,Run business workflow,User confirms expected output,,,,Pending,
+UAT,Review exceptions,Open issues assigned and dated,,,,Pending,
+UAT,Review handover and support,Customer accepts documentation and support contacts,,,,Pending,
+Close,Remove temporary access and test data,Removal confirmed,,,,Pending,

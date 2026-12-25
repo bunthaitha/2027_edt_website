@@ -1,0 +1,42 @@
+.ph{color:white;background:#061633 url(/community/registration.webp) right 42% / 62% auto no-repeat;position:relative;isolation:isolate;padding:clamp(62px,6vw,100px) 0 112px}
+.ph:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061633 33%,#061633e8 40%,#06163345 68%,#0616330a)}
+.ph h1{font-size:clamp(42px,4.95vw,80px)}.ph p{color:#e4ebf6;max-width:46%;font-size:1.15rem}
+.pa,.switches,.jumps{display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-weight:bold}
+.quick{position:relative;display:grid;grid-template-columns:repeat(3,1fr);border-radius:14px;background:white;margin-top:-54px;box-shadow:0 10px 36px #10254a1c;padding:22px 0}
+.quick button{display:flex;text-align:left;align-items:center;gap:16px;padding:7px 8%;font-weight:bold;font-size:1.12rem}
+.quick button+button{border-left:1px solid #dee4ed}
+.quick small{display:block;color:#53637a;font-weight:400;margin-top:7px;font-size:.91rem}
+main svg{stroke:var(--red);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none;width:32px;height:32px;flex:none}
+.jumps{padding:32px 0;justify-content:center;font-size:.95rem;gap:18px 4vw}
+.band{padding-block:clamp(52px,5vw,84px)}.pale{background:#f2f6fb}
+.modelGrid,.academy{display:grid;grid-template-columns:1fr 1.2fr;gap:5%;align-items:center}
+#choices button{display:block;text-align:left;padding:16px;width:100%;font-weight:bold;border-bottom:1px solid #d7e0eb}
+#choices button:after{content:'→';float:right}
+#choices [aria-pressed=true]{background:#10294d;color:white;border-radius:6px}
+#modelInfo{background:white;border-radius:14px;padding:clamp(25px,3vw,55px);border-top:4px solid var(--red)}
+#modelInfo h3{font-size:1.6rem;margin:0 0 15px}
+#modelInfo a,.academy a,#offers a,#downloads a,#benefits button,.academy button,#offers button{color:#135596;font-weight:bold}
+#modelInfo a{display:block;margin-bottom:22px}
+main a:hover,#benefits button:hover,#offers button:hover,.academy button:hover{color:var(--red)}
+#benefits,#links{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+#benefits>div{border-top:1px solid #d8e1ec;padding-top:24px}
+#benefits p,#offers p,.academy details p{font-size:1rem;margin:0 0 14px}
+.switches{gap:10px;margin-bottom:22px}
+.switches button{padding:10px 18px;border-radius:25px;background:white;border:1px solid #d2ddeb}
+.switches [aria-pressed=true]{background:#10294d;color:white}
+#offers{border-radius:12px;background:white;padding:0 26px}
+#offers>div{display:grid;grid-template-columns:1.6fr 1fr .65fr auto;gap:24px;padding:21px 0;align-items:center}
+#offers>div+div{border-top:1px solid #dce4ee}
+#offers p{margin:6px 0 0}#offers a{line-height:1.7}
+.academy{grid-template-columns:1fr 1fr}
+.academy img{width:100%;border-radius:14px;margin-bottom:16px}
+.academy button{margin-bottom:20px}
+#links{gap:14px;margin-bottom:38px}#links a{background:white;border-radius:9px;padding:23px 18px;font-weight:bold}
+#downloads{display:grid;grid-template-columns:repeat(2,1fr);column-gap:36px}
+#downloads a{padding:18px 0;border-top:1px solid #d4deea;display:flex;justify-content:space-between;gap:10px}
+.strip{background:#112e55;color:white;padding:48px 0}.strip .pa{justify-content:space-between}.strip h2{margin:0 0 12px}
+#modal .pa{gap:14px}#modal textarea{min-height:84px}#modal input,#modal textarea{font-weight:400}
+#modal .btn:hover,.ph .btn:hover{color:white}
+@media(max-width:1050px){.ph{background-size:cover}.ph:before{background:linear-gradient(90deg,#041533f5,#061633b0 63%,#06163340)}.ph p{max-width:65%}#benefits,#links{grid-template-columns:1fr 1fr}#offers>div{grid-template-columns:1fr 1fr;gap:12px}#offers button{text-align:left}}
+@media(max-width:760px){.quick,.modelGrid,.academy,#downloads,#offers>div{grid-template-columns:1fr;gap:18px}.ph p{max-width:100%}.ph{background-position:center}.ph:before{background:#041633bd}.quick button+button{border:0}.jumps{justify-content:flex-start}.ph .tag{font-size:.7rem}.quick button{font-size:1rem}.pa{gap:18px}.academy summary{font-size:1rem}#offers>div{gap:10px}#benefits,#links{gap:16px}.strip .pa{font-size:.92rem}}
+@media(max-width:490px){#benefits,#links{grid-template-columns:1fr}}
